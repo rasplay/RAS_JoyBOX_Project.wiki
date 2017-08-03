@@ -4,6 +4,6 @@
 
 ## Support Function
 * [GPIO Joystick](https://github.com/rasplay/RAS_JoyBOX_Project/tree/master/mk_arcade_joystick_rpi)
-* [ADD CLCD](https://github.com/rasplay/RAS_JoyBOX_Project/tree/master/RetroPie-Clcd)
+* [CLCD Print](https://github.com/rasplay/RAS_JoyBOX_Project/tree/master/RetroPie-Clcd)
 
 
