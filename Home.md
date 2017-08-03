@@ -1,7 +1,6 @@
-Welcome to the RAS_JoyBOX wiki!
+# Welcome to the RAS_JoyBOX
 
-
-# RAS-JoyBOX #
+## RAS-JoyBOX ##
 > Ras Joy-BOX Play RetroPie with Based on the recalbox team gpio joystick on the Raspberry-Pi Emulator Merchine :
 * https://retropie.org.uk/
 * https://github.com/recalbox/mk_arcade_joystick_rpi
