@@ -16,7 +16,7 @@
 ![RAS-JoyBOX](https://i.imgur.com/eCt6yDG.jpg)
 
 * ** RAS JoyBOX 12T type MDF Case Drawing and Sheet, 2015 Ver.**
-  - Drawing [Here](https://github.com/rasplay/RAS_JoyBOX_Project/tree/master/drawing)
+  - MDF Drawing And Sheet [Here](https://github.com/rasplay/RAS_JoyBOX_Project/tree/master/drawing)
 
 * **GPIO Joystick at the RaspberryPi**
   - About more install and how to use and description through [here](https://github.com/rasplay/RAS_JoyBOX/tree/master/mk_arcade_joystick_rpi).
